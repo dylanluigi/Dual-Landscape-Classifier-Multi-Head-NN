@@ -1,0 +1,182 @@
+id,filename,cover_type,time_of_day
+000001,001.webp,bosc nordic,dia
+000002,002.jpg,bosc nordic,dia
+000003,003.jpg,bosc nordic,crepuscle
+000004,004.jpg,bosc nordic,dia
+000005,005.jpg,bosc nordic,dia
+000006,006.jpg,bosc nordic,dia
+000007,007.jpg,bosc nordic,dia
+000008,008.jpg,bosc nordic,dia
+000009,009.jpeg,bosc nordic,dia
+000010,010.jpg,bosc nordic,dia
+000011,011.jpg,bosc nordic,nit
+000012,012.webp,bosc nordic,nit
+000013,013.jpg,bosc nordic,nit
+000014,014.webp,bosc nordic,nit
+000015,015.jpg,bosc nordic,nit
+000016,016.jpg,bosc nordic,nit
+000017,017.jpg,bosc nordic,nit
+000018,018.jpg,bosc nordic,nit
+000019,019.webp,bosc nordic,nit
+000020,020.jpg,bosc nordic,nit
+000021,021.jpg,bosc nordic,nit
+000022,022.jpeg,bosc nordic,dia
+000023,023.jpeg,bosc nordic,dia
+000024,024.jpeg,bosc nordic,dia
+000025,025.jpeg,bosc nordic,dia
+000026,026.jpg,bosc nordic,crepuscle
+000027,027.jpeg,selva tropical,dia
+000028,028.webp,selva tropical,dia
+000029,029.webp,selva tropical,dia
+000030,030.jpg,selva tropical,dia
+000031,031.jpeg,selva tropical,dia
+000032,032.jpg,selva tropical,dia
+000033,033.jpg,selva tropical,dia
+000034,034.jpg,selva tropical,dia
+000035,035.jpg,selva tropical,dia
+000036,036.jpg,selva tropical,dia
+000037,037.jpg,selva tropical,dia
+000038,038.jpeg,selva tropical,dia
+000039,039.jpg,selva tropical,dia
+000040,040.jpg,selva tropical,dia
+000041,041.jpg,selva tropical,dia
+000042,042.jpg,selva tropical,nit
+000043,043.jpg,selva tropical,nit
+000044,044.jpg,selva tropical,nit
+000045,045.jpg,selva tropical,nit
+000046,046.jpeg,selva tropical,nit
+000047,047.jpeg,selva tropical,nit
+000048,048.jpg,selva tropical,nit
+000049,049.jpg,selva tropical,nit
+000050,050.jpg,selva tropical,nit
+000051,051.webp,selva tropical,nit
+000052,052.jpeg,savanna,nit
+000053,053.jpg,savanna,nit
+000054,054.webp,savanna,nit
+000055,055.jpg,savanna,nit
+000056,056.jpg,savanna,nit
+000057,057.jpg,savanna,nit
+000058,058.jpg,savanna,nit
+000059,059.jpg,savanna,dia
+000060,060.jpeg,savanna,dia
+000061,061.jpg,savanna,dia
+000062,062.jpeg,savanna,dia
+000063,063.jpeg,savanna,dia
+000064,064.jpg,savanna,crepuscle
+000065,065.jpg,savanna,dia
+000066,066.jpg,savanna,dia
+000067,067.jpg,savanna,dia
+000068,068.jpg,costa,dia
+000069,069.jpeg,costa,dia
+000070,070.jpeg,costa,dia
+000071,071.jpeg,costa,dia
+000072,072.jpeg,costa,dia
+000073,073.jpeg,costa,dia
+000074,074.jpeg,costa,dia
+000075,075.jpeg,costa,dia
+000076,076.jpg,costa,dia
+000078,078.jpeg,costa,dia
+000079,079.jpg,costa,dia
+000080,080.jpg,costa,dia
+000081,081.jpg,costa,nit
+000082,082.jpg,costa,nit
+000083,083.jpeg,costa,crepuscle
+000084,084.jpg,costa,nit
+000085,085.jpg,costa,nit
+000086,086.jpg,costa,nit
+000087,087.jpg,costa,nit
+000088,088.jpg,costa,nit
+000089,089.jpg,costa,nit
+000090,090.jpg,costa,nit
+000091,091.jpg,ciutat,dia
+000092,092.jpg,ciutat,dia
+000093,093.webp,ciutat,dia
+000094,094.webp,ciutat,dia
+000095,095.webp,ciutat,dia
+000096,096.jpg,ciutat,dia
+000097,097.jpg,ciutat,dia
+000098,098.webp,ciutat,dia
+000099,099.jpeg,ciutat,dia
+000100,100.jpg,ciutat,dia
+000101,101.jpg,ciutat,dia
+000102,102.jpg,ciutat,dia
+000103,103.jpeg,ciutat,dia
+000104,104.jpeg,ciutat,dia
+000105,105.jpeg,ciutat,dia
+000106,106.jpg,ciutat,dia
+000107,107.jpg,ciutat,dia
+000108,108.jpg,ciutat,dia
+000109,109.jpeg,ciutat,dia
+000110,110.jpeg,ciutat,nit
+000111,111.jpeg,ciutat,nit
+000112,112.jpg,ciutat,nit
+000113,113.jpg,ciutat,nit
+000114,114.jpg,ciutat,nit
+000115,115.jpg,ciutat,nit
+000116,116.jpg,ciutat,nit
+000117,117.jpg,ciutat,nit
+000118,118.webp,ciutat,nit
+000119,119.jpg,ciutat,nit
+000120,120.jpg,ciutat,nit
+000121,121.jpeg,bosc nordic,crepuscle
+000122,122.jpg,bosc nordic,crepuscle
+000123,123.jpeg,bosc nordic,crepuscle
+000124,124.webp,bosc nordic,crepuscle
+000125,125.jpg,bosc nordic,crepuscle
+000126,126.jpg,bosc nordic,crepuscle
+000127,127.jpg,bosc nordic,crepuscle
+000128,128.jpg,bosc nordic,crepuscle
+000129,129.jpg,bosc nordic,crepuscle
+000130,130.jpeg,bosc nordic,crepuscle
+000131,131.jpg,bosc nordic,crepuscle
+000132,132.jpg,bosc nordic,crepuscle
+000133,133.jpg,bosc nordic,crepuscle
+000134,134.jpg,bosc nordic,crepuscle
+000135,135.webp,bosc nordic,crepuscle
+000136,136.jpg,selva tropical,crepuscle
+000137,137.jpg,selva tropical,crepuscle
+000138,138.jpg,selva tropical,crepuscle
+000139,139.jpg,selva tropical,crepuscle
+000140,140.jpg,selva tropical,crepuscle
+000141,141.jpg,selva tropical,crepuscle
+000142,142.jpg,selva tropical,crepuscle
+000143,143.jpeg,selva tropical,crepuscle
+000144,144.jpg,selva tropical,crepuscle
+000145,145.jpeg,selva tropical,crepuscle
+000146,146.jpg,savanna,crepuscle
+000147,147.webp,savanna,crepuscle
+000148,148.webp,savanna,crepuscle
+000149,149.webp,savanna,crepuscle
+000150,150.jpg,savanna,crepuscle
+000151,151.jpg,savanna,crepuscle
+000152,152.jpg,savanna,crepuscle
+000153,153.jpg,savanna,crepuscle
+000154,154.jpg,savanna,crepuscle
+000155,155.jpeg,savanna,crepuscle
+000156,156.webp,savanna,crepuscle
+000157,157.jpeg,savanna,crepuscle
+000158,158.webp,savanna,crepuscle
+000159,159.jpeg,savanna,crepuscle
+000160,160.jpeg,costa,crepuscle
+000161,161.jpeg,costa,crepuscle
+000162,162.jpg,costa,crepuscle
+000163,163.jpg,costa,crepuscle
+000164,164.jpg,costa,crepuscle
+000165,165.jpg,costa,crepuscle
+000166,166.jpeg,costa,crepuscle
+000167,167.jpg,costa,crepuscle
+000168,168.jpeg,costa,crepuscle
+000169,169.webp,costa,crepuscle
+000170,170.jpg,ciutat,crepuscle
+000171,171.jpg,ciutat,crepuscle
+000172,172.jpg,ciutat,crepuscle
+000173,173.webp,ciutat,crepuscle
+000174,174.jpg,ciutat,crepuscle
+000175,175.jpeg,ciutat,crepuscle
+000176,176.webp,ciutat,crepuscle
+000177,177.webp,ciutat,crepuscle
+000178,178.jpeg,ciutat,crepuscle
+000179,179.jpeg,ciutat,crepuscle
+000180,180.jpg,ciutat,crepuscle
+000181,181.jpg,ciutat,crepuscle
+000182,182.jpeg,ciutat,crepuscle

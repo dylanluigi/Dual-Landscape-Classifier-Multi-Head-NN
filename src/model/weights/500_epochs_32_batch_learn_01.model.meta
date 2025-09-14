@@ -1,0 +1,7 @@
+# Neural Network Model Metadata
+feature_type=HSV
+input_size=256
+training_samples=180
+cover_types=5
+time_periods=3
+timestamp=1750269096133

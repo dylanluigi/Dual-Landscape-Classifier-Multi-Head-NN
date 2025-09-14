@@ -1,0 +1,10 @@
+# Multi-Head Neural Network Configuration
+hsv_mode=true
+max_epochs=500
+batch_size=32
+input_size=256
+hidden_size_1=128
+hidden_size_2=64
+cover_type_outputs=5
+time_of_day_outputs=3
+architecture=multi_head

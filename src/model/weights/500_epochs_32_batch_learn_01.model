@@ -1,0 +1,7 @@
+# Multi-Head Neural Network Model Index File
+# This file serves as the base for loading the complete model
+# Network file: 500_epochs_32_batch_learn_01.model_network.ltim
+created=1750269096133
+networks=1
+architecture=multi_head
+feature_type=HSV
